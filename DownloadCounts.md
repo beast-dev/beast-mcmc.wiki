@@ -2,30 +2,34 @@ The http://evolve.zoo.ox.ac.uk/beast/ web site has now been closed down and the 
 
 # Total Downloads #
 ## By platform ##
-| Mac OS X | 19,915 |
+| Platform | Count|
 |:---------|:-----|
+| Mac OS X | 19,915 |
 | Windows | 41,536 |
 | Linux/UNIX | 11,617 |
 | Total | 73,068 |
 
 ## By milestone versions ##
+| Version | Count|
+|:---------|:-----|
 | v1.8 | 62967 |
-|:-------|:----|
 | v1.4 | 1328 |
 | v1.3 | 4169 |
 | v1.2 | 802 |
 | v1.0.3 | 798 |
 
 ## Version: v1.8.4 ##
+| Platform | Count|
+|:---------|:-----|
 | Mac OS X | 10,340 |
-|:---------|:----|
 | Windows | 24,113 |
 | Linux/UNIX | 5818 |
 | Total | 40,271 |
 
 ## Version: v1.4.1 ##
+| Platform | Count|
+|:---------|:-----|
 | Mac OS X | 547 |
-|:---------|:----|
 | Windows | 1094 |
 | Linux/UNIX | 256 |
 | Total | 1897 |
