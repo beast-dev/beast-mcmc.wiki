@@ -1,20 +1,29 @@
-The http://evolve.zoo.ox.ac.uk/beast/ web site has now been closed down and the location for downloads been shifted to this googlecode project.
+The http://evolve.zoo.ox.ac.uk/beast/ web site has now been closed down and the location for downloads been shifted to this GitHub repository.
+
 # Total Downloads #
 ## By platform ##
-| Mac OS X | 3287 |
+| Mac OS X | 19,915 |
 |:---------|:-----|
-| Windows | 4586 |
-| Linux/UNIX | 2228 |
-| Total | 10101 |
+| Windows | 41,536 |
+| Linux/UNIX | 11,617 |
+| Total | 73,068 |
 
 ## By milestone versions ##
-| v1.0.3 | 798 |
+| v1.8 | 62967 |
 |:-------|:----|
-| v1.2 | 802 |
-| v1.3 | 4169 |
 | v1.4 | 1328 |
+| v1.3 | 4169 |
+| v1.2 | 802 |
+| v1.0.3 | 798 |
 
-## Last version: v1.4.1 ##
+## Version: v1.8.4 ##
+| Mac OS X | 10,340 |
+|:---------|:----|
+| Windows | 24,113 |
+| Linux/UNIX | 5818 |
+| Total | 40,271 |
+
+## Version: v1.4.1 ##
 | Mac OS X | 547 |
 |:---------|:----|
 | Windows | 1094 |
@@ -57,4 +66,3 @@ The raw data:
 256	BEASTv1.4.1.tgz
 1094	BEASTv1.4.1.zip
 ```
-
